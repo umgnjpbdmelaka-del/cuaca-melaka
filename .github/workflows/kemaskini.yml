@@ -2,7 +2,9 @@ name: Kemaskini data cuaca, hujan & aras air
 
 on:
   schedule:
-    - cron: '*/15 * * * *'   # setiap 15 minit (waktu UTC; GitHub kadang-kadang lewat beberapa minit)
+    # setiap 15 minit, ~10 minit selepas JPS mengemas kini bacaan (:00, :15, :30, :45).
+    # Elak minit :00 kerana GitHub paling sibuk pada masa itu.
+    - cron: '10,25,40,55 * * * *'
   workflow_dispatch:          # butang "Run workflow" untuk jalan manual
 
 permissions:
