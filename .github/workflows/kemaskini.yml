@@ -1,4 +1,4 @@
-name: Kemaskini data cuaca, hujan & aras air
+name: Kemaskini data cuaca, hujan & aras air 
 
 on:
   schedule:
