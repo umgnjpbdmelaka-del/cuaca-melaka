@@ -1,25 +1,25 @@
 ﻿id,nama,daerah,lembangan,sub_lembangan,kemaskini,aras,normal,waspada,amaran,bahaya,status,status_teks,lat,lon
-0270231WL,Sg. Siput di Jamb. Sg. Simpang Ampat (F2),Alor Gajah,Sungai Linggi (Melaka),Sg. Linggi,20/12/2026 02:45,23.53,23.0,24.2,24.5,25.0,0,Normal,2.436861,102.183361
-0290301WL,Sg. Siput di Kg. Sg. Siput (F2),Alor Gajah,Sungai Linggi (Melaka),Sg. Siput,20/12/2026 02:45,7.24,5.0,7.4,7.65,7.85,0,Normal,2.443472,102.114444
-0310341WL,Sg. Batang Melaka di Jambatan Tebong (F2),Alor Gajah,Sungai Melaka,Sg. Batang Melaka,20/12/2026 02:45,37.43,36.0,39.0,40.0,41.0,0,Normal,2.430814,102.339295
-0290421WL,Sg. Batang Melaka di Gadek (F2),Alor Gajah,Sungai Melaka,Sg. Batang Melaka,20/12/2026 02:45,19.71,19.0,20.2,20.5,20.8,0,Normal,2.4075,102.254222
-0290211WL,Sg. Melaka di Melaka Pindah (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 02:45,11.04,10.0,11.3,11.48,11.9,0,Normal,2.373472,102.221139
-0290141WL,Sg. Melaka di Pantai Belimbing (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 02:45,2.98,2.3,3.5,4.8,5.2,0,Normal,2.34,102.254444
-0310281WL,Empangan Durian Tunggal (F2),Alor Gajah,Sungai Melaka,Sg. Durian Tunggal,20/12/2026 02:45,28.8,27.0,30.0,31.0,33.0,0,Normal,2.334423,102.304542
+0270231WL,Sg. Siput di Jamb. Sg. Simpang Ampat (F2),Alor Gajah,Sungai Linggi (Melaka),Sg. Linggi,20/12/2026 03:00,23.53,23.0,24.2,24.5,25.0,0,Normal,2.436861,102.183361
+0290301WL,Sg. Siput di Kg. Sg. Siput (F2),Alor Gajah,Sungai Linggi (Melaka),Sg. Siput,20/12/2026 03:00,7.24,5.0,7.4,7.65,7.85,0,Normal,2.443472,102.114444
+0310341WL,Sg. Batang Melaka di Jambatan Tebong (F2),Alor Gajah,Sungai Melaka,Sg. Batang Melaka,20/12/2026 03:00,37.42,36.0,39.0,40.0,41.0,0,Normal,2.430814,102.339295
+0290421WL,Sg. Batang Melaka di Gadek (F2),Alor Gajah,Sungai Melaka,Sg. Batang Melaka,20/12/2026 03:00,19.71,19.0,20.2,20.5,20.8,0,Normal,2.4075,102.254222
+0290211WL,Sg. Melaka di Melaka Pindah (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 03:00,11.04,10.0,11.3,11.48,11.9,0,Normal,2.373472,102.221139
+0290141WL,Sg. Melaka di Pantai Belimbing (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 03:00,2.97,2.3,3.5,4.8,5.2,0,Normal,2.34,102.254444
+0310281WL,Empangan Durian Tunggal (F2),Alor Gajah,Sungai Melaka,Sg. Durian Tunggal,20/12/2026 03:00,28.81,27.0,30.0,31.0,33.0,0,Normal,2.334423,102.304542
 0290161WL,Sg. Durian Tunggal di Bt. 11 Air Resam (F2),Alor Gajah,Sungai Melaka,Sg. Durian Tunggal,19/12/2026 23:15,6.95,5.0,6.5,7.0,7.5,1,Waspada,2.323389,102.290972
-0290231WL,Pintu Air Durian Tunggal U/S (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 02:45,2.92,3.0,3.7,3.79,4.0,0,Normal,2.296,102.260944
-0290221WL,Pintu Air Durian Tunggal D/S (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 02:45,1.41,3.0,3.7,3.79,4.0,0,Normal,2.296,102.260944
+0290231WL,Pintu Air Durian Tunggal U/S (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 03:00,2.92,3.0,3.7,3.79,4.0,0,Normal,2.296,102.260944
+0290221WL,Pintu Air Durian Tunggal D/S (F2),Alor Gajah,Sungai Melaka,Sg. Melaka,20/12/2026 03:00,1.42,3.0,3.7,3.79,4.0,0,Normal,2.296,102.260944
 0310291WL,Empangan Jus (F2),Jasin,Sungai Melaka,Sg. Batang Melaka,20/12/2026 00:00,68.32,71.0,74.0,75.0,77.0,0,Normal,2.441361,102.369194
-0310211WL,Sg. Kesang di Selandar (F2),Jasin,Sungai Kesang,Sg. Selandar,20/12/2026 02:45,43.13,42.0,45.0,46.0,48.0,0,Normal,2.390472,102.381222
-0310251WL,Sg. Kesang di Rumah Pam Telok Rimba (F2),Jasin,Sungai Kesang,Sg. Kesang,20/12/2026 02:45,4.41,2.2,5.0,5.3,5.6,0,Normal,2.175,102.501389
-0310321WL,Pintu Air Kuala Kesang (F2),Jasin,Sungai Kesang,Sg. Kesang,20/12/2026 02:45,2.93,1.0,4.0,5.0,7.0,0,Normal,2.10797,102.4858
-0300081WL,Sg. Bemban di Bemban (F2),Jasin,Sungai Duyong,Sg. Bemban,20/12/2026 02:45,5.77,5.0,7.4,7.7,8.0,0,Normal,2.265006,102.37697
-0300071WL,Sg. Ayer Panas di Tehel (RHN),Jasin,Sungai Duyong,Sg. Ayer Panas,20/12/2026 02:45,0.68,1.0,3.0,4.0,5.0,0,Normal,2.243248,102.342608
-0290241WL,Pintu Air Klebang Besar U/S (F2),Melaka Tengah,Sungai Melaka,Sg. Malim,20/12/2026 02:45,0.99,0.5,1.4,1.58,2.0,0,Normal,2.217528,102.202833
+0310211WL,Sg. Kesang di Selandar (F2),Jasin,Sungai Kesang,Sg. Selandar,20/12/2026 03:00,43.11,42.0,45.0,46.0,48.0,0,Normal,2.390472,102.381222
+0310251WL,Sg. Kesang di Rumah Pam Telok Rimba (F2),Jasin,Sungai Kesang,Sg. Kesang,20/12/2026 03:00,4.42,2.2,5.0,5.3,5.6,0,Normal,2.175,102.501389
+0310321WL,Pintu Air Kuala Kesang (F2),Jasin,Sungai Kesang,Sg. Kesang,20/12/2026 03:00,3.01,1.0,4.0,5.0,7.0,0,Normal,2.10797,102.4858
+0300081WL,Sg. Bemban di Bemban (F2),Jasin,Sungai Duyong,Sg. Bemban,20/12/2026 03:00,5.8,5.0,7.4,7.7,8.0,0,Normal,2.265006,102.37697
+0300071WL,Sg. Ayer Panas di Tehel (RHN),Jasin,Sungai Duyong,Sg. Ayer Panas,20/12/2026 03:00,0.68,1.0,3.0,4.0,5.0,0,Normal,2.243248,102.342608
+0290241WL,Pintu Air Klebang Besar U/S (F2),Melaka Tengah,Sungai Melaka,Sg. Malim,20/12/2026 03:00,1.04,0.5,1.4,1.58,2.0,0,Normal,2.217528,102.202833
 0290351WL,Pintu Air Klebang Besar D/S (F2),Melaka Tengah,Sungai Melaka,Sg. Malim,20/12/2026 02:15,0.88,0.5,1.4,1.58,2.0,0,Normal,2.217528,102.202833
-0290341WL,Pintu Air Cheng U/S (F2),Melaka Tengah,Sungai Melaka,Sg. Melaka,20/12/2026 02:45,0.96,1.7,2.2,2.85,3.5,0,Normal,2.25293,102.23522
-0290331WL,Pintu Air Cheng D/S (F2),Melaka Tengah,Sungai Melaka,Sg. Melaka,20/12/2026 02:45,0.89,1.7,2.2,2.29,3.5,0,Normal,2.252869,102.235225
-0290491WL,Sg. Putat di Kg. Sg. Putat (F2),Melaka Tengah,Sungai Melaka,Sg. Putat,20/12/2026 02:45,1.8,1.0,3.0,4.0,5.0,0,Normal,2.256972,102.271722
-0310371WL,Barrage Sungai Melaka U/S (F2),Melaka Tengah,Sungai Kesang,Sg. Melaka,20/12/2026 02:45,1.58,-1.0,3.0,4.0,6.0,0,Normal,2.190499,102.244242
-0300061WL,Sg. Duyong di Bukit Katil (RHN),Melaka Tengah,Sungai Duyong,Sg. Duyong,20/12/2026 02:45,1.86,,,,,0,Normal,2.22813,102.313488
-0300051WL,Pintu Air Sg. Duyong (F2),Melaka Tengah,Sungai Duyong,Sg. Duyong,20/12/2026 02:45,1.32,0.25,1.2,1.38,1.8,1,Waspada,2.198881,102.298598
+0290341WL,Pintu Air Cheng U/S (F2),Melaka Tengah,Sungai Melaka,Sg. Melaka,20/12/2026 03:00,0.99,1.7,2.2,2.85,3.5,0,Normal,2.25293,102.23522
+0290331WL,Pintu Air Cheng D/S (F2),Melaka Tengah,Sungai Melaka,Sg. Melaka,20/12/2026 03:00,0.93,1.7,2.2,2.29,3.5,0,Normal,2.252869,102.235225
+0290491WL,Sg. Putat di Kg. Sg. Putat (F2),Melaka Tengah,Sungai Melaka,Sg. Putat,20/12/2026 03:00,1.8,1.0,3.0,4.0,5.0,0,Normal,2.256972,102.271722
+0310371WL,Barrage Sungai Melaka U/S (F2),Melaka Tengah,Sungai Kesang,Sg. Melaka,20/12/2026 03:00,1.61,-1.0,3.0,4.0,6.0,0,Normal,2.190499,102.244242
+0300061WL,Sg. Duyong di Bukit Katil (RHN),Melaka Tengah,Sungai Duyong,Sg. Duyong,20/12/2026 03:00,1.9,,,,,0,Normal,2.22813,102.313488
+0300051WL,Pintu Air Sg. Duyong (F2),Melaka Tengah,Sungai Duyong,Sg. Duyong,20/12/2026 03:00,1.37,0.25,1.2,1.38,1.8,1,Waspada,2.198881,102.298598
